@@ -154,3 +154,17 @@ Occurrences : 2
 **Varun B R**
 Electronics and Communication Engineering
 
+/*
+Example
+Suppose you modify search.c in VS Code.
+1. Save the file.
+2. Open the terminal.
+3. Run:
+git add .
+git commit -m "Improved search functionality"
+git push
+
+
+Now your GitHub repository will contain the latest changes.
+*/
+
