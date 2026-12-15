@@ -1,0 +1,9 @@
+# Executable files
+a.out
+inverted_search
+
+# Object files
+*.o
+
+# Generated database backup
+backup.txt
